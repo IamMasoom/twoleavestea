@@ -1,67 +1,97 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
-    <link href="./output.css" rel="stylesheet">
-    <title>Two Leaves Tea</title>
-</head>
-<body>
-    <main>
-        <header>
-            <div class="offer"></div>
-            <nav>
-                <div class="left">
-                    <ul>
-                        <li>
-                            <a href="#">Shop</a>
-                        </li>
-                        <li>
-                            <a href="#">Learn</a>
-                        </li>
-                        <li>
-                            <a href="#">Reviews</a>
-                        </li>
-                    </ul>
+<!doctype html>
+<html lang="en" class="h-full w-full">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet"/>
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <title>Two Leaves Tea</title>
+    </head>
+    <style>
+        @font-face {
+            font-family: "Reckless";
+            src: url("./assets/RecklessFont.woff") format("woff");
+        }
+
+        .reckless {
+            font-family: "Reckless";
+        }
+    </style>
+    <body class="h-full w-full bg-[#FBF9EB]">
+        <main class="h-full w-full">
+            <header class="w-full fixed">
+                <div class="offer w-full py-1.5 text-center bg-[#2A2857]">
+                    <p
+                        class="font-semibold text-white text-[12px] tracking-wider"
+                    >
+                        FREE&nbsp; US&nbsp; SHIPPING&nbsp; FOR&nbsp;
+                        ORDERS&nbsp; OVER&nbsp; $75
+                    </p>
                 </div>
 
-                <div class="logo">
-                    <img src="" alt="">
+                <nav
+                    class="relative flex justify-between items-center bg-white w-full px-8 h-[8vh] border-b border-black"
+                >
+                    <div class="left">
+                        <ul class="flex gap-5 reckless text-2xl">
+                            <li>
+                                <span>Shop <i class="ri-arrow-drop-down-line"></i>
+                            </li>
+                            <li>
+                                Learn <i class="ri-arrow-drop-down-line"></i>
+                            </li>
+                            <li>
+                                Reviews
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="logo absolute left-1/2 -translate-x-1/2">
+                        <img src="./assets/Logo.svg" alt="" />
+                    </div>
+
+                    <div class="right">
+                        <ul class="flex gap-5 text-sm font-semibold items-center">
+                            <li>
+                                <a href="#" class="">MY ACCOUNT</a>
+                            </li>
+                            <li>
+                                <a href="#">CAFE & WHOLESALE PARTNERS</a>
+                            </li>
+                            <li>
+                                <a href="#">TEA JOURNAL</a>
+                            </li>
+                            <div class="cart text-[30px] font-medium relative">
+                                <i class="ri-shopping-bag-4-line after:absolute after:content-['3'] after:font-medium after:-right-2 after:top-1 after:text-center after:text-[15px] after:w-5 after:h-5 after:rounded-full after:bg-amber-300 "></i>
+                            </div>
+                        </ul>
+                    </div>
+                </nav>
+            </header>
+
+            <div class="hero-section h-[300vh] pt-[12vh]">
+                <div class="hero-text">
+                    <h1>Cere - Memorial Day Sale</h1>
+
+                    <p>
+                        Refresh your summer ritual with organic ceremonial
+                        matcha. Enjoy 20% off ceremonial matcha tins this
+                        Memorial Day weekend.
+                    </p>
+
+                    <p>
+                        Use code: <span>CERE-MEMORIAL-DAY</span> at checkout and
+                        save!
+                    </p>
+
+                    <p>
+                        Discount valid from Friday, May 22 through Monday, May
+                        25
+                    </p>
+
+                    <button>Shop Now</button>
                 </div>
-
-                <div class="right">
-                    <ul>
-                        <li>
-                            <a href="#" class="">MY ACCOUNT</a>
-                        </li>
-                        <li>
-                            <a href="#">CAFE & WHOLESALE PARTNERS</a>
-                        </li>
-                        <li>
-                            <a href="#">TEA JOURNAL</a>
-                        </li>
-                    </ul>
-                    <div class="cart"></div>
-                </div>
-            </nav>
-        </header>
-
-        <div class="hero-section">
-            <div class="hero-text">
-                <h1>
-                    Cere - Memorial Day Sale
-                </h1>
-
-                <p>Refresh your summer ritual with organic ceremonial matcha. Enjoy 20% off ceremonial matcha tins this Memorial Day weekend.</p>
-
-                <p>Use code: <span>CERE-MEMORIAL-DAY</span> at checkout and save!</p>
-
-                <p>Discount valid from Friday, May 22 through Monday, May 25</p>
-
-                <button>Shop Now</button>
             </div>
-        </div>
-    </main>
-</body>
+        </main>
+    </body>
 </html>
